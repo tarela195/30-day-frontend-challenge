@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="./style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Day 6</title>
+  </head>
+  <body>
+    <h1> <center> <u>DAY 6: FORMS </u></center></h1>
+    <form action="#" method="POST">
+      <fieldset>
+        <legend> Student Details</legend>
+      <label for="fname">  First Name:</label>
+      <input type="text" id="fname" name="name" placeholder=" John" required>
+      <br>
+      <label for="lname"> Last Name: </label>
+      <input type="text" id="lname" name="name" placeholder="Smith" required>
+      <br>
+      <label for="email">Email:</label>
+      <input type="email" id="email" name="email" placeholder="example@gmail.com" required>
+      <br>
+      <label for="phone"> Phone Number: </label>
+      <input type="tel" id="phone" name="phone" placeholder="08012345678" maxlength="11" required>
+      <br>
+      <label for="DOB"> Date of Birth:</label>
+      <input type="date" id="DOB" name="DOB" placeholder="dd/mm/yyyy">
+      </fieldset>
+      <br>
+      <label for="gender">Gender:</label>
+      <label for="gender"> male </label>
+      <input type="radio" id="gender" name="gender"> 
+      <label for="gender"> female</label>
+      <input type="radio" id="gender" name="gender">
+      <label for="gender"> rather not specify</label>
+      <input type="radio" id="gender" name="gender">
+      <br>
+      <label for="course"> Course:</label>
+      <select>
+        <option>HTML</option>
+        <option>CSS</option>
+        <option>JAVASCRIPT</option>
+      </select>
+      <br>
+      <label for="password"> Password:</label>
+      <input type="password" id="password" name="password" minlength="8" maxlength="16" placeholder="********" required>
+      <br>
+      <label for="interests">Interests:</label>
+      <br>
+      <label for="interests"> reading</label>
+      <input type="checkbox" id="interests" name="interests">
+      <label for="interests"> coding</label>
+      <input type="checkbox" id="interests" name="interests">
+      <label for="interests"> writing</label>
+      <input type="checkbox" id="interests" name="interests">
+      <br>
+      <label for="messages"> Messages:</label>
+      <input type="textarea" id="messages" name="messages" placeholder="type here...">
+      <br>
+      <button type="submit"> Submit</button>
+      
+    </form>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
